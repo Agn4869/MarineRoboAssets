@@ -16,18 +16,10 @@ models = []
 names = {
     '175USV_Body': ('usv', '175 无人艇', '水面'),
     'survey': ('survey', 'ARMs AUV', '水下'),
-    'submarine_body': ('submarine', '潜艇艇身', '水下'),
     'ship': ('ship', '大型船舶', '水面'),
     'newton': ('newton', 'Newton 夹爪主体', '部件'),
     'x500': ('x500', 'X500 机架', '空中'),
-    'harbor': ('harbor', '港口', '环境'),
-    'east': ('east', '东航标', '环境'),
-    'west': ('west', '西航标', '环境'),
-    'single_reef': ('reef', '礁石', '环境'),
-    'coast_rocks_01': ('rocks', '海岸岩石', '环境'),
-    'dead_tree_trunk': ('trunk', '枯木', '环境'),
     'jaw': ('jaw', 'Newton 活动爪片', '部件'),
-    'submarine_blade': ('blade', '潜艇桨叶', '部件'),
     'prop0': ('prop0', 'X500 旋翼 01', '部件'),
     'prop2': ('prop2', 'X500 旋翼 02', '部件'),
     'UCX_175USV_Body': ('collision', '175 碰撞体', '部件')
@@ -43,7 +35,7 @@ def save(mesh, src, slug, name, group):
     data = mesh.export(file_type='glb', include_normals=False)
     (out / (slug + '.glb')).write_bytes(data)
     folder = src.parts[1] if src.parts[0]=='studio' else 'uvdms'
-    license_name = {'x500':'BSD-3-Clause', 'newton':'GPL-2.0', 'scans':'CC0'}.get(folder,'CC BY-NC 4.0')
+    license_name = {'x500':'BSD-3-Clause', 'newton':'GPL-2.0'}.get(folder,'CC BY-NC 4.0')
     models.append(dict(id=slug, name=name, group=group, source=src.as_posix(),
                        license=license_name, faces=len(mesh.faces), size=len(data)))
     print(slug, len(mesh.faces), len(data), flush=True)
@@ -120,7 +112,7 @@ def robot(file):
     return tm.util.concatenate(parts)
 
 
-files = {p.stem:p for p in (assets/'studio').rglob('*.obj')}
+files = {p.stem:p for p in (assets/'studio').rglob('*.obj') if p.stem in names}
 for stem, info in names.items():
     src = files[stem]
     save(read_obj(src), src.relative_to(assets), *info)

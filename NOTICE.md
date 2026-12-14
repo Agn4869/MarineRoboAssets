@@ -39,4 +39,4 @@ Assets and examples are provided as-is, without safety, fitness, hardware calibr
 
 ## MarineRoboStudio
 
-See the [per-directory licenses](assets/studio/README.md). Only fleet, objects and survey in this collection use the root CC BY-NC 4.0 license. X500, Newton and Poly Haven files retain their own terms.
+See the [per-directory licenses](assets/studio/README.md). Only fleet and survey in this collection use the root CC BY-NC 4.0 license. X500 and Newton files retain their own terms.
