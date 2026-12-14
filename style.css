@@ -77,3 +77,8 @@ h2{font-size:18px}.details{padding:12px 13px 4px}
 #list img{width:72px}
 #meta,p{font-size:12px}
 }
+/* Keep the viewport and controls visible while browsing long catalogs. */
+@media(min-width:801px){
+ aside{contain:size;min-height:0}
+ #list{min-height:0;overscroll-behavior:contain}
+}
