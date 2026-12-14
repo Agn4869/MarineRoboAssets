@@ -1,6 +1,6 @@
 # MarineRoboStudio · 近海试验区
 
-[在线操作](https://fmu.agncode.top/) · [网页实景与操作指南](https://agn4869.github.io/MarineRoboLab/simulation.html#display) · [文件校验表](files.sha256)
+[三维模型库](https://agn4869.github.io/MarineRoboAssets/) · [在线操作](https://fmu.agncode.top/) · [网页实景与操作指南](https://agn4869.github.io/MarineRoboLab/simulation.html#display) · [文件校验表](files.sha256)
 
 | 无人艇 | ARMs AUV | 水下双臂 |
 | --- | --- | --- |

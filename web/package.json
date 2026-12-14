@@ -1,0 +1,9 @@
+{
+  "name": "marineroboassets-viewer", "version": "1.0.0", "private": true,
+  "scripts": {
+    "build": "python build.py && npm run bundle",
+    "bundle": "esbuild viewer.js --bundle --minify --outfile=dist/viewer.js && cp index.html style.css mark.svg dist/ && cp node_modules/three/LICENSE dist/three-license.txt"
+  },
+  "dependencies": {"three": "0.180.0"},
+  "devDependencies": {"esbuild": "0.25.10"}
+}
