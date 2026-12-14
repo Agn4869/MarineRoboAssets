@@ -1,8 +1,8 @@
-# UVDMS asset card
+# UVDMS mechanical model
 
-[Repository overview](../../README.md) · [中文快速开始](../../README.zh-CN.md) · [License and attribution](../../NOTICE.md)
+[Run in MuJoCo](../../UVDMS.md) · [中文快速开始](../../README.zh-CN.md) · [License and attribution](../../NOTICE.md)
 
-## Model identity
+## Geometry and joints
 
 CAD-derived three-hull underwater vehicle with two manipulators. Packaged from the corrected UVDMS URDF used by UVMS-DriftManip; visuals are reduced SolidWorks-exported STL meshes. Model filenames, SI units, source joint transforms and explicit inertias are retained. No original SolidWorks assemblies, thesis images or third-party tasks are included.
 

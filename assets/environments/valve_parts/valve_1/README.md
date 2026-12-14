@@ -1,17 +1,13 @@
 # Valve 1 static part
 
-## English
+[中文](#中文) · [Collection](../../README.md) · [Sources](../../SOURCES.md)
 
-Cleaned static URDF/STL export from the supplied `1号阀.SLDPRT` export directory. This part contains one fixed link and no joint; it is a geometry asset, not a complete rotating valve assembly.
+## Model
 
-![Valve 1 preview](../../../docs/images/environments/valve_1.png)
+Static URDF and STL exported from `1号阀.SLDPRT`. The URDF specifies a mass of 2.0277 kg. It contains one fixed link and no joints. Rotation requires a separate joint in the parent assembly.
 
-Mass in the exported URDF: 2.0277 kg. The mesh is retained as exported and the original SolidWorks source file is not included.
+![Valve 1 preview](../../../../docs/images/environments/valve_1.png)
 
 ## 中文
 
-这是从用户提供的 `1号阀.SLDPRT` 导出目录整理出的静态 URDF/STL 资产。它只有一个固定link，没有关节；这是几何资产，不是完整的旋转阀门装配体。
-
-![一号阀预览](../../../docs/images/environments/valve_1.png)
-
-导出URDF中的质量为2.0277 kg。网格保持导出版本，原始SolidWorks源文件不包含在仓库中。
+该零件从 `1号阀.SLDPRT` 导出。URDF 中的质量为 2.0277 kg，模型只有一个固定连杆。若要模拟转动，需在装配体中添加关节。网格保留导出时的几何形状，仓库未包含原始 SolidWorks 文件。

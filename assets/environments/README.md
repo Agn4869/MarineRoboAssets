@@ -1,6 +1,8 @@
-# Environment interaction assets
+# Mechanical interaction models
 
-This directory contains reusable articulated environment objects for robot manipulation: push buttons, levers, sliders, panels and a wheel valve.
+[中文说明](#中文说明) · [Sources and licenses](SOURCES.md)
+
+Choose a jointed mechanism for interaction tests or a static mesh for visual inspection. Check each asset’s license before redistribution.
 
 **No SolidWorks files are included.** No `.SLDASM`, `.SLDPRT`, CAD assembly, or private source project is redistributed here.
 

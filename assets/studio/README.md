@@ -1,4 +1,4 @@
-# MarineRoboStudio · 机器人与部件
+# 机器人与部件
 
 [三维模型库](https://agn4869.github.io/MarineRoboAssets/) · [网页实景与操作指南](https://agn4869.github.io/MarineRoboLab/simulation.html#display) · [文件校验表](files.sha256)
 
@@ -8,7 +8,7 @@
 | Newton 夹爪 | X500 | 更多模型 |
 | [![Newton](https://agn4869.github.io/MarineRoboLab/scenes/newton.webp)](newton/) | [![X500](https://agn4869.github.io/MarineRoboLab/scenes/x500.webp)](x500/) | [三维模型库](https://agn4869.github.io/MarineRoboAssets/) |
 
-点击 AgnSim 运行截图进入对应目录。画面包含完整场景，Newton 目录仅提供夹爪。
+选择图片查看源文件。截图来自 MarineRoboStudio，Newton 目录只包含夹爪模型。
 
 打开 Blender，选择「导入 → Wavefront (.obj)」，先试 [175USV_Body.obj](fleet/175USV_Body.obj)。把同名 MTL 和 OBJ 放在一起。需要碰撞体时单独导入 UCX 文件。旋翼和夹爪是独立部件，需在引擎中设置位置与关节。
 

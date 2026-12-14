@@ -1,8 +1,10 @@
 # Exported interaction assembly
 
-## English
+[中文](#中文) · [Collection](../README.md) · [Sources](../SOURCES.md)
 
-This directory is a cleaned, portable export of the user-provided `env.SLDASM` workspace. It is **not the original SolidWorks assembly**: no `.SLDASM`, `.SLDPRT`, SolidWorks history, export log or private launch configuration is included.
+## Model
+
+This URDF export has three links and two revolute joints. The original SolidWorks files and export history are excluded. Verify the reconstructed axis of `joint2` before using the model for dynamics.
 
 Contents:
 

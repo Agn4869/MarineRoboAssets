@@ -1,6 +1,8 @@
 # Marine mechanism derivatives
 
-## English
+[中文](#中文) · [Collection](../README.md) · [Sources](../SOURCES.md)
+
+## Model
 
 WasserMan-derived marine-style appearance variants of the lever and slider, plus a grounded panel composition. The upstream mechanism definitions and notices are retained; these are not manufacturer CAD or calibrated hardware.
 

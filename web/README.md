@@ -1,10 +1,10 @@
-# MarineRoboAssets 三维模型库
+# 三维预览页面
 
 [打开网页](https://agn4869.github.io/MarineRoboAssets/) · [双臂机器人](https://agn4869.github.io/MarineRoboAssets/#uvdms) · [源资产和许可](../assets/studio/)
 
 拖动模型旋转，双指或滚轮缩放。聚焦画布后可用方向键和加减键操作。链接中的 `#usv` 等标识对应单个模型。无 WebGL 2 时显示静态缩略图。
 
-## 本地运行
+## 构建与本地预览
 
 在仓库根目录执行，使用 Python 3.11+、Node 22 和 npm。
 

@@ -16,8 +16,8 @@
           "bytes": 308784
         },
         "README.md": {
-          "sha256": "caaf496ab9456b8f72125576534a8162397064e73eaac74cbed2312bd599478d",
-          "bytes": 816
+          "sha256": "bdca3845f98494786b5a725f754f21f1f3ddb7b1f014e501b6963106494725ae",
+          "bytes": 632
         },
         "urdf/model.urdf": {
           "sha256": "c7309a13db7abd4d48e8b5911a660af57227a8f344aac800b3e8db6d2024f9dd",
@@ -37,8 +37,8 @@
           "bytes": 475584
         },
         "README.md": {
-          "sha256": "18159bd0d790b361cba08b60571f59927b1ccc36fb1266a492b7fc6d4e10f328",
-          "bytes": 822
+          "sha256": "e99a0c616f7d6faf80bdf3238edc00b1c7520dba9bfbced4906bd48f6e594b62",
+          "bytes": 638
         },
         "urdf/model.urdf": {
           "sha256": "a0e12eed39d93dbc3a54eb38dc50e06059bac11a32a53726d9f75021a3593972",
@@ -58,8 +58,8 @@
           "bytes": 12784
         },
         "README.md": {
-          "sha256": "2a21c02ef6d061558d9a9ac400d210d0c6c2305cccde78c052e7094d465457b5",
-          "bytes": 850
+          "sha256": "09ba1e854383541ee8a925381426fa00ae4611684a9a8d4293eed09583663755",
+          "bytes": 646
         },
         "urdf/model.urdf": {
           "sha256": "07c348520dd67d79a4f6f643e6e20b9cbeebaf50df02b3e8ddda56ffe72d47a3",
