@@ -121,7 +121,9 @@ save(robot(assets/urdf), urdf, 'uvdms', 'UVDMS 双臂机器人', '水下')
 models.insert(1, models.pop())
 (out/'models.json').write_text(json.dumps(models,ensure_ascii=False,indent=2))
 
-shutil.copytree('thumbs',out/'thumbs',dirs_exist_ok=True)
+(out/'thumbs').mkdir(exist_ok=True)
+for model in models:
+    shutil.copy(Path('thumbs') / (model['id']+'.webp'), out/'thumbs')
 for path in ['studio/newton/BlueSim.txt','studio/newton/newton-source.zip','studio/x500/X500.txt']:
     shutil.copy(assets/path, out)
 shutil.copy('../LICENSE-CODE',out/'viewer-license.txt')
