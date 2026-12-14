@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="MarineRoboAssets">
+<defs><linearGradient id="a" x2="1" y2=".3"><stop stop-color="#f7f9fc"/><stop offset="1" stop-color="#e5f1ff"/></linearGradient></defs>
+<rect width="1200" height="300" rx="34" fill="url(#a)"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-weight="700">
+<text x="61" y="155" fill="#171d2a" font-size="64" letter-spacing="-3">MarineRobo<tspan fill="#086ac2">Assets</tspan></text>
+<text x="65" y="206" font-size="19" letter-spacing="4" fill="#086ac2">MODELS   /   COMPONENTS</text></g>
+<g transform="translate(930 150) scale(.84) translate(-930 -150)"><path d="M730 124l90 -45 90 45 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#fff"/>
+<path d="M730 124l90 45 0 90 -90 -45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#afd4ff"/>
+<path d="M820 169l90 -45 0 90 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#4289df"/>
+<path d="M950 124l90 -45 90 45 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#fff"/>
+<path d="M950 124l90 45 0 90 -90 -45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#afd4ff"/>
+<path d="M1040 169l90 -45 0 90 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#4289df"/>
+<path d="M840 182l90 -45 90 45 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#fff"/>
+<path d="M840 182l90 45 0 90 -90 -45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#afd4ff"/>
+<path d="M930 227l90 -45 0 90 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#4289df"/>
+<path d="M840 67l90 -45 90 45 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#fff"/>
+<path d="M840 67l90 45 0 90 -90 -45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#afd4ff"/>
+<path d="M930 112l90 -45 0 90 -90 45Z" stroke="#086ac2" stroke-width="1" opacity="1" fill="#4289df"/>
+</g></svg>
