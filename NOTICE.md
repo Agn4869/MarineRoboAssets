@@ -1,6 +1,6 @@
 # License scope and attribution / 许可与署名
 
-Copyright © 2026 Agn4869. Repository: https://github.com/Agn4869/Robotics-Digital-Assets
+Copyright © 2026 Agn4869. Repository: https://github.com/Agn4869/MarineRoboAssets
 
 ## Assets, model descriptions and gallery
 
@@ -10,7 +10,7 @@ Unless a file explicitly states otherwise, `assets/`, `docs/images/`, and the re
 
 Suggested attribution (add an actual change statement if modified):
 
-> UVDMS assets from Robotics-Digital-Assets by Agn4869, https://github.com/Agn4869/Robotics-Digital-Assets, licensed under CC BY-NC 4.0. Changes: none.
+> UVDMS assets from MarineRoboAssets by Agn4869, https://github.com/Agn4869/MarineRoboAssets, licensed under CC BY-NC 4.0. Changes: none.
 
 This notice explains, and does not replace or expand, the standard license. Statutory exceptions remain applicable. The license does not require a citation for every private use or automatically govern every research result that does not share licensed material. If these assets support your research, **please cite the repository in the paper's methods or acknowledgements** using [CITATION.cff](CITATION.cff).
 

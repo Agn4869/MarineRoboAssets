@@ -45,8 +45,8 @@ These files are separately licensed upstream assets and derivatives. Their licen
 Python 3.10+ is recommended. The release is exercised with MuJoCo **3.3.7**; use the pinned requirements first.
 
 ```bash
-git clone https://github.com/Agn4869/Robotics-Digital-Assets.git
-cd Robotics-Digital-Assets
+git clone https://github.com/Agn4869/MarineRoboAssets.git
+cd MarineRoboAssets
 python -m venv .venv
 ```
 
@@ -144,7 +144,7 @@ The original CAD export is intentionally not redistributed. To package an author
 
 When publicly sharing these assets or modified versions, retain attribution to **Agn4869**, the repository link, license and disclaimer notices, and identify modifications as required by CC BY-NC 4.0. A ready-to-use credit:
 
-> UVDMS assets from Robotics-Digital-Assets by Agn4869, https://github.com/Agn4869/Robotics-Digital-Assets, licensed under CC BY-NC 4.0. Changes: none.
+> UVDMS assets from MarineRoboAssets by Agn4869, https://github.com/Agn4869/MarineRoboAssets, licensed under CC BY-NC 4.0. Changes: none.
 
 If used in research, please also cite this repository in your methods or acknowledgements. GitHub's **Cite this repository** button uses [CITATION.cff](CITATION.cff). See [NOTICE.md](NOTICE.md) for the distinction between mandatory license attribution and the research-citation request. For commercial asset use, contact the maintainer for separate permission.
 

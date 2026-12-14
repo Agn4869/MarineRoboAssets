@@ -47,8 +47,8 @@
 建议Python 3.10及以上，先使用已验证的MuJoCo 3.3.7版本。
 
 ```bash
-git clone https://github.com/Agn4869/Robotics-Digital-Assets.git
-cd Robotics-Digital-Assets
+git clone https://github.com/Agn4869/MarineRoboAssets.git
+cd MarineRoboAssets
 python -m venv .venv
 ```
 
@@ -130,7 +130,7 @@ python examples/render_gallery.py
 
 可直接复制的署名：
 
-> 本项目使用Agn4869发布的Robotics-Digital-Assets UVDMS资产：https://github.com/Agn4869/Robotics-Digital-Assets ，许可为CC BY-NC 4.0。修改：无。
+> 本项目使用Agn4869发布的MarineRoboAssets UVDMS资产：https://github.com/Agn4869/MarineRoboAssets ，许可为CC BY-NC 4.0。修改：无。
 
 如有修改，将“修改：无”换成实际内容。商业使用请另行联系维护者取得许可。
 

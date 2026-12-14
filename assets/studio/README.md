@@ -2,6 +2,14 @@
 
 [在线操作](https://fmu.agncode.top/) · [网页实景与操作指南](https://agn4869.github.io/MarineRoboLab/simulation.html#display) · [文件校验表](files.sha256)
 
+| 无人艇 | ARMs AUV | 水下双臂 |
+| --- | --- | --- |
+| [![USV](https://agn4869.github.io/MarineRoboLab/scenes/usv.webp)](fleet/) | [![ARMs AUV](https://agn4869.github.io/MarineRoboLab/scenes/survey.webp)](survey/) | [![UVDMS](https://agn4869.github.io/MarineRoboLab/scenes/uvdms.webp)](../uvdms/) |
+| Newton 夹爪 | X500 | 港口与航标 |
+| [![Newton](https://agn4869.github.io/MarineRoboLab/scenes/newton.webp)](newton/) | [![X500](https://agn4869.github.io/MarineRoboLab/scenes/x500.webp)](x500/) | [![港口](https://agn4869.github.io/MarineRoboLab/scenes/harbor.webp)](objects/) |
+
+点击 AgnSim 运行截图进入对应目录。画面包含完整场景，Newton 目录仅提供夹爪。
+
 打开 Blender，选择「导入 → Wavefront (.obj)」，先试 [175USV_Body.obj](fleet/175USV_Body.obj)。把同名 MTL 和 OBJ 放在一起。需要碰撞体时单独导入 UCX 文件。螺旋桨、旋翼和夹爪是独立部件，需在引擎中设置位置与关节。
 
 | Directory | 内容 | 许可 |
