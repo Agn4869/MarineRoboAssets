@@ -101,3 +101,27 @@ body.locked{overflow:hidden}
  #stage #hud button{padding:7px 6px}
  #label{letter-spacing:0}
 }
+
+/* MarineRobo family */
+:root{--blue:#06c;--sea:#06c;--ink:#1d1d1f;--muted:#60646d;--line:#e3e6eb}
+body{background:linear-gradient(#f5f7fb,#fff 700px,#f5f5f7);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+header{margin:14px auto 0;width:min(1340px,96%);border:1px solid var(--line);border-radius:22px;background:#ffffffed;box-shadow:0 5px 24px #243d6508}
+header .wrap{width:min(1180px,96%);min-height:62px}
+header .brand{font-size:21px;letter-spacing:-.75px}
+.brand img,.brand svg{width:33px}
+header nav,header #family{gap:4px}
+header nav a,header #family a{border:0;border-radius:30px;padding:8px 15px}
+header nav a:hover,header nav a[aria-current],header #family a:hover,header #family a[aria-current]{color:var(--ink);background:#f3f4f7}
+header .github,header .link{border-radius:32px;background:#0071e3;color:white;padding:7px 17px;border:none;font-size:14px}
+header .github:hover,header .link:hover{background:#005ec2}
+@media(max-width:975px){
+ header nav span,header #family a span{display:none}
+}
+@media(max-width:800px){
+ header .wrap{flex-wrap:wrap;padding:10px;gap:8px}
+ header nav,header #family{order:3;width:100%;justify-content:space-around;margin:0}
+ header nav a,header #family a{padding:6px 10px}
+ header .brand{font-size:18px}
+ header .brand img,header .brand svg{width:28px}
+ header .link,header .github{padding:6px 10px;font-size:12px}
+}
