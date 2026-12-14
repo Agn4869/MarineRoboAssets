@@ -36,3 +36,7 @@ See [assets/environments/README.md](assets/environments/README.md), [SOURCES.md]
 **公开分享本模型或其修改版时，必须保留Agn4869署名、仓库链接、CC BY-NC 4.0许可及免责声明，并注明修改。** 公开展示中涉及授权素材时，应在图注、视频简介或项目说明中作合理署名。许可不授予资产商用权；工具脚本MIT许可不改变资产的非商用条件。标准CC许可不等于对所有私人使用或不含授权素材的研究结果强制论文引用；科研使用请在方法或致谢中引用本仓库。
 
 Assets and examples are provided as-is, without safety, fitness, hardware calibration or real-robot performance guarantees. Joint effort limits, controller gains and simplified collision shapes are simulation assumptions, not instructions for operating hardware.
+
+## MarineRoboStudio
+
+See the [per-directory licenses](assets/studio/README.md). Only fleet, objects and survey in this collection use the root CC BY-NC 4.0 license. X500, Newton and Poly Haven files retain their own terms.

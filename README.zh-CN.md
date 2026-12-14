@@ -2,6 +2,8 @@
 
 [MarineRoboLab](https://agn4869.github.io/MarineRoboLab/) · [MarineRoboSim](https://agn4869.github.io/MarineRoboLab/simulation.html) · [MarineRoboStudio](https://agn4869.github.io/MarineRoboLab/simulation.html#display) · **MarineRoboAssets**
 
+[**近海试验区资产**](assets/studio/) · 17 个 OBJ 网格、材质与海岸贴图 · [在线体验](https://fmu.agncode.top/)
+
 面向机器人研究的可复用数字资产：机器人模型、操作对象、仿真场景与物理参数参考。
 
 **发布与维护：[Agn4869](https://github.com/Agn4869)** · [English](README.md) · [许可与署名](NOTICE.md) · [引用信息](CITATION.cff)

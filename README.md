@@ -2,6 +2,8 @@
 
 [MarineRoboLab](https://agn4869.github.io/MarineRoboLab/) · [MarineRoboSim](https://agn4869.github.io/MarineRoboLab/simulation.html) · [MarineRoboStudio](https://agn4869.github.io/MarineRoboLab/simulation.html#display) · **MarineRoboAssets**
 
+[**Studio collection**](assets/studio/) · 17 OBJ meshes, materials and coastal textures · [Web demo](https://fmu.agncode.top/)
+
 Reusable digital assets for robotics research: robot models, manipulation objects, simulation scenes, and physical parameter references.
 
 **Maintained by [Agn4869](https://github.com/Agn4869)** · [中文说明](README.zh-CN.md) · [Attribution & license](NOTICE.md) · [Citation](CITATION.cff)

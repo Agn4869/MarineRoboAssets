@@ -1,0 +1,5 @@
+newmtl submarine_body
+Ka 0.105 0.19 0.24
+Kd 0.105 0.19 0.24
+Ks 0.22 0.23 0.24
+Ns 40

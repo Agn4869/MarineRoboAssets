@@ -1,0 +1,123 @@
+# File produced by Open Asset Import Library (http://www.assimp.sf.net)
+# (assimp v5.3.0)
+
+newmtl Mtl
+Kd 0.796078444 0.823529422 0.937254906
+Ka 0 0 0
+Ks 0.398039222 0.411764711 0.468627453
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl1
+Kd 0.380392164 0.478431374 0.788235307
+Ka 0 0 0
+Ks 0.380392164 0.478431374 0.788235307
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl2
+Kd 1 0 0
+Ka 0 0 0
+Ks 1 0 0
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl3
+Kd 0.388235301 0.400000006 0.858823538
+Ka 0 0 0
+Ks 0.388235301 0.400000006 0.858823538
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl7
+Kd 1 1 1
+Ka 0 0 0
+Ks 1 1 1
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtla
+Kd 1 0.811764717 0.623529434
+Ka 0 0 0
+Ks 0.5 0.405882359 0.311764717
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl9
+Kd 0.678431392 0.678431392 0.729411781
+Ka 0 0 0
+Ks 0.678431392 0.678431392 0.729411781
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl4
+Kd 1 0.690196097 0.509803951
+Ka 0 0 0
+Ks 1 0.690196097 0.509803951
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl5
+Kd 0.968627453 0.258823544 0.258823544
+Ka 0 0 0
+Ks 0.968627453 0.258823544 0.258823544
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtlb
+Kd 0 0 1
+Ka 0 0 0
+Ks 0 0 1
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl6
+Kd 0.588235319 0.588235319 0.631372571
+Ka 0 0 0
+Ks 0.588235319 0.588235319 0.631372571
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
+newmtl Mtl8
+Kd 0.729411781 0.678431392 0.678431392
+Ka 0 0 0
+Ks 0.729411781 0.678431392 0.678431392
+Ke 0 0 0
+Tf 0 0 0
+d 1
+Ns 20
+illum 2
+
