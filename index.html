@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarineRoboAssets · 三维模型库</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="../MarineRoboLab/"><img src="mark.svg" alt="">MarineRobo<b>Assets</b></a>
+<nav aria-label="MarineRobo 项目切换">
+<a href="../MarineRoboLab/">Lab <span>算法实验室</span></a>
+<a href="../MarineRoboLab/simulation.html">Sim <span>动力学与通信</span></a>
+<a href="../MarineRoboLab/simulation.html#display">Studio <span>仿真与显示</span></a>
+<a aria-current="page" href="./">Assets <span>机器人资产</span></a>
+</nav>
+<a class="link" href="https://github.com/Agn4869/MarineRoboAssets">GitHub ↗</a>
+</div></header>
+<main class="wrap">
+<div class="title"><div><small>MARINEROBO　/　3D LIBRARY</small><h1>海洋机器人模型库</h1></div>
+<a href="../MarineRoboLab/simulation.html#assets">查看应用场景 ↗</a></div>
+<div class="workspace">
+<aside>
+<div class="filter"><input type="search" id="search" placeholder="搜索模型" aria-label="搜索模型">
+<select id="group" aria-label="筛选类别"><option value="">全部</option></select></div>
+<div class="count"><b>模型目录</b><span id="count" aria-live="polite"></span></div>
+<div id="list"></div>
+</aside>
+<article>
+<div id="stage">
+<canvas id="scene" tabindex="0" aria-label="三维模型，拖动旋转，滚轮或双指缩放，也可使用方向键和加减键"></canvas>
+<img id="fallback" alt="" hidden>
+<div id="hud"><span id="label"></span><div>
+<button id="spin" aria-pressed="false">自转</button>
+<button id="wire" aria-pressed="false">线框</button>
+<button id="reset">复位</button></div></div>
+<div id="zoom"><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button></div>
+<div id="status" role="status">正在加载模型目录…</div>
+<div id="hint">拖动旋转　·　滚轮或双指缩放</div>
+</div>
+<div class="details"><div class="row"><h2 id="name">三维预览</h2><button id="share">复制链接</button></div>
+<div id="meta"></div>
+<div class="row actions"><a id="source">查看源文件 ↗</a><a id="folder">资产目录 ↗</a><a id="license">许可与署名 ↗</a></div>
+<p id="note"></p></div>
+</article>
+</div>
+<footer>© Agn4869　·　<a href="https://github.com/Agn4869/MarineRoboAssets/tree/main/web">网页源码</a>　·　<a href="viewer-license.txt">MIT</a>　·　<a href="three-license.txt">Three.js</a>　·　<a href="https://github.com/Agn4869/MarineRoboAssets/blob/main/NOTICE.md">来源和许可</a>　·　<a href="X500.txt">X500</a>　·　<a href="BlueSim.txt">Newton GPL</a> / <a href="newton-source.zip">原始源码</a></footer>
+</main></body></html>

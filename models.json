@@ -1,0 +1,164 @@
+[
+  {
+    "id": "usv",
+    "name": "175 无人艇",
+    "group": "水面",
+    "source": "studio/fleet/175USV_Body.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 159726,
+    "size": 3254504
+  },
+  {
+    "id": "uvdms",
+    "name": "UVDMS 双臂机器人",
+    "group": "水下",
+    "source": "uvdms/urdf/uvdms.urdf",
+    "license": "CC BY-NC 4.0",
+    "faces": 334226,
+    "size": 6460064
+  },
+  {
+    "id": "survey",
+    "name": "ARMs AUV",
+    "group": "水下",
+    "source": "studio/survey/survey.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 38719,
+    "size": 785476
+  },
+  {
+    "id": "submarine",
+    "name": "潜艇艇身",
+    "group": "水下",
+    "source": "studio/fleet/submarine_body.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 12484,
+    "size": 279964
+  },
+  {
+    "id": "ship",
+    "name": "大型船舶",
+    "group": "水面",
+    "source": "studio/fleet/ship.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 48124,
+    "size": 1054928
+  },
+  {
+    "id": "newton",
+    "name": "Newton 夹爪主体",
+    "group": "部件",
+    "source": "studio/newton/newton.obj",
+    "license": "GPL-2.0",
+    "faces": 16842,
+    "size": 337496
+  },
+  {
+    "id": "x500",
+    "name": "X500 机架",
+    "group": "空中",
+    "source": "studio/x500/x500.obj",
+    "license": "BSD-3-Clause",
+    "faces": 42864,
+    "size": 848204
+  },
+  {
+    "id": "harbor",
+    "name": "港口",
+    "group": "环境",
+    "source": "studio/objects/harbor.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 5376,
+    "size": 114540
+  },
+  {
+    "id": "east",
+    "name": "东航标",
+    "group": "环境",
+    "source": "studio/objects/dual_beacon_goal/east.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 1464,
+    "size": 31300
+  },
+  {
+    "id": "west",
+    "name": "西航标",
+    "group": "环境",
+    "source": "studio/objects/dual_beacon_goal/west.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 1464,
+    "size": 31300
+  },
+  {
+    "id": "reef",
+    "name": "礁石",
+    "group": "环境",
+    "source": "studio/objects/single_reef.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 320,
+    "size": 7356
+  },
+  {
+    "id": "rocks",
+    "name": "海岸岩石",
+    "group": "环境",
+    "source": "studio/scans/coast_rocks_01.obj",
+    "license": "CC0",
+    "faces": 70418,
+    "size": 1408672
+  },
+  {
+    "id": "trunk",
+    "name": "枯木",
+    "group": "环境",
+    "source": "studio/scans/dead_tree_trunk.obj",
+    "license": "CC0",
+    "faces": 12804,
+    "size": 261344
+  },
+  {
+    "id": "jaw",
+    "name": "Newton 活动爪片",
+    "group": "部件",
+    "source": "studio/newton/jaw.obj",
+    "license": "GPL-2.0",
+    "faces": 240,
+    "size": 5628
+  },
+  {
+    "id": "blade",
+    "name": "潜艇桨叶",
+    "group": "部件",
+    "source": "studio/fleet/submarine_blade.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 3072,
+    "size": 62376
+  },
+  {
+    "id": "prop0",
+    "name": "X500 旋翼 01",
+    "group": "部件",
+    "source": "studio/x500/prop0.obj",
+    "license": "BSD-3-Clause",
+    "faces": 7164,
+    "size": 146232
+  },
+  {
+    "id": "prop2",
+    "name": "X500 旋翼 02",
+    "group": "部件",
+    "source": "studio/x500/prop2.obj",
+    "license": "BSD-3-Clause",
+    "faces": 7279,
+    "size": 148764
+  },
+  {
+    "id": "collision",
+    "name": "175 碰撞体",
+    "group": "部件",
+    "source": "studio/fleet/UCX_175USV_Body.obj",
+    "license": "CC BY-NC 4.0",
+    "faces": 88,
+    "size": 2716
+  }
+]
