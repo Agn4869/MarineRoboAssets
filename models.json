@@ -27,15 +27,6 @@
     "size": 785476
   },
   {
-    "id": "submarine",
-    "name": "潜艇艇身",
-    "group": "水下",
-    "source": "studio/fleet/submarine_body.obj",
-    "license": "CC BY-NC 4.0",
-    "faces": 12484,
-    "size": 279964
-  },
-  {
     "id": "ship",
     "name": "大型船舶",
     "group": "水面",
@@ -63,60 +54,6 @@
     "size": 848204
   },
   {
-    "id": "harbor",
-    "name": "港口",
-    "group": "环境",
-    "source": "studio/objects/harbor.obj",
-    "license": "CC BY-NC 4.0",
-    "faces": 5376,
-    "size": 114540
-  },
-  {
-    "id": "east",
-    "name": "东航标",
-    "group": "环境",
-    "source": "studio/objects/dual_beacon_goal/east.obj",
-    "license": "CC BY-NC 4.0",
-    "faces": 1464,
-    "size": 31300
-  },
-  {
-    "id": "west",
-    "name": "西航标",
-    "group": "环境",
-    "source": "studio/objects/dual_beacon_goal/west.obj",
-    "license": "CC BY-NC 4.0",
-    "faces": 1464,
-    "size": 31300
-  },
-  {
-    "id": "reef",
-    "name": "礁石",
-    "group": "环境",
-    "source": "studio/objects/single_reef.obj",
-    "license": "CC BY-NC 4.0",
-    "faces": 320,
-    "size": 7356
-  },
-  {
-    "id": "rocks",
-    "name": "海岸岩石",
-    "group": "环境",
-    "source": "studio/scans/coast_rocks_01.obj",
-    "license": "CC0",
-    "faces": 70418,
-    "size": 1408672
-  },
-  {
-    "id": "trunk",
-    "name": "枯木",
-    "group": "环境",
-    "source": "studio/scans/dead_tree_trunk.obj",
-    "license": "CC0",
-    "faces": 12804,
-    "size": 261344
-  },
-  {
     "id": "jaw",
     "name": "Newton 活动爪片",
     "group": "部件",
@@ -124,15 +61,6 @@
     "license": "GPL-2.0",
     "faces": 240,
     "size": 5628
-  },
-  {
-    "id": "blade",
-    "name": "潜艇桨叶",
-    "group": "部件",
-    "source": "studio/fleet/submarine_blade.obj",
-    "license": "CC BY-NC 4.0",
-    "faces": 3072,
-    "size": 62376
   },
   {
     "id": "prop0",
