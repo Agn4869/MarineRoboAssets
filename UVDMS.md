@@ -109,3 +109,13 @@ The original CAD export is intentionally not redistributed. To package an author
 ## Platform reference
 
 Xinyang Xiong (熊昕飏), *水下航行器-双臂机械手动力学耦合分析及协调控制*, doctoral dissertation, Huazhong University of Science and Technology, 2025.
+
+## Check a local dual-arm model
+
+Run from the repository root with standard Python.
+
+```bash
+python tools/check_uvdms.py path/to/uvdms.urdf
+```
+
+The check compares 20 movable joints by name, type, parent, child, origin, axis, limits and mimic attributes. It reads local URDF files without loading meshes. Verify fixed joints, inertia, collision geometry and simulation behavior separately.
