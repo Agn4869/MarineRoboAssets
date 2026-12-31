@@ -3,7 +3,7 @@
     "id": "usv",
     "name": "175 无人艇",
     "group": "水面",
-    "source": "studio/fleet/175USV_Body.obj",
+    "source": "vehicles/asv/asv_175/hull.obj",
     "license": "CC BY-NC 4.0",
     "faces": 159726,
     "size": 3254504
@@ -84,7 +84,7 @@
     "id": "collision",
     "name": "175 碰撞体",
     "group": "部件",
-    "source": "studio/fleet/UCX_175USV_Body.obj",
+    "source": "vehicles/asv/asv_175/hull_collision.obj",
     "license": "CC BY-NC 4.0",
     "faces": 88,
     "size": 2716
