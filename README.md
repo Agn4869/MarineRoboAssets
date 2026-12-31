@@ -35,7 +35,7 @@ The fixed base lets you inspect the arms and grippers. The floating example omit
 
 Original models, documentation and images use [CC BY-NC 4.0](LICENSE). Python tools and examples use [MIT](LICENSE-CODE). When sharing assets, credit Agn4869, link to this repository, retain license and disclaimer notices, and describe any changes. Commercial use requires separate permission. Third-party assets retain their own licenses.
 
-[Attribution and notices](NOTICE.md) · [Cite this work](CITATION.cff) · [Related experiments](https://github.com/Agn4869/UVMS-DriftManip)
+[Attribution and notices](NOTICE.md) · [Cite this work](CITATION.cff) · [Related experiments in MarineRoboLab](https://github.com/Agn4869/MarineRoboLab/tree/main/examples)
 
 ---
 

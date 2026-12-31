@@ -35,7 +35,7 @@ python examples/preview.py --model fixed
 
 本项目原创模型、文档和图片使用 [CC BY-NC 4.0](LICENSE)，Python 工具和示例使用 [MIT](LICENSE-CODE)。公开分享模型时请保留 Agn4869 署名、仓库地址、许可与免责声明，并注明修改。商业用途需另行授权。第三方文件遵循各自的许可。
 
-[许可与署名示例](NOTICE.md) · [学术引用](CITATION.cff) · [配套实验](https://github.com/Agn4869/UVMS-DriftManip)
+[许可与署名示例](NOTICE.md) · [学术引用](CITATION.cff) · [MarineRoboLab 配套实验](https://github.com/Agn4869/MarineRoboLab/tree/main/examples)
 
 ---
 
