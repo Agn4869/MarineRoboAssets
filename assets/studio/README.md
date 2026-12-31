@@ -4,17 +4,18 @@
 
 | 无人艇 | ARMs AUV | 水下双臂 |
 | --- | --- | --- |
-| [![USV](https://agn4869.github.io/MarineRoboLab/scenes/usv.webp)](fleet/) | [![ARMs AUV](https://agn4869.github.io/MarineRoboLab/scenes/survey.webp)](survey/) | [![UVDMS](https://agn4869.github.io/MarineRoboLab/scenes/uvdms.webp)](../uvdms/) |
+| [![USV](https://agn4869.github.io/MarineRoboLab/scenes/usv.webp)](../vehicles/asv/asv_175/) | [![ARMs AUV](https://agn4869.github.io/MarineRoboLab/scenes/survey.webp)](survey/) | [![UVDMS](https://agn4869.github.io/MarineRoboLab/scenes/uvdms.webp)](../uvdms/) |
 | Newton 夹爪 | X500 | 更多模型 |
 | [![Newton](https://agn4869.github.io/MarineRoboLab/scenes/newton.webp)](newton/) | [![X500](https://agn4869.github.io/MarineRoboLab/scenes/x500.webp)](x500/) | [三维模型库](https://agn4869.github.io/MarineRoboAssets/) |
 
 选择图片查看源文件。截图来自 MarineRoboStudio，Newton 目录只包含夹爪模型。
 
-打开 Blender，选择「导入 → Wavefront (.obj)」，先试 [175USV_Body.obj](fleet/175USV_Body.obj)。把同名 MTL 和 OBJ 放在一起。需要碰撞体时单独导入 UCX 文件。旋翼和夹爪是独立部件，需在引擎中设置位置与关节。
+打开 Blender，选择「导入 → Wavefront (.obj)」，先试 [hull.obj](../vehicles/asv/asv_175/hull.obj)。把 `hull.mtl` 和 OBJ 放在一起。需要碰撞体时单独导入 `hull_collision.obj`。旋翼和夹爪是独立部件，需在引擎中设置位置与关节。
 
 | Directory | 内容 | 许可 |
 | --- | --- | --- |
-| [fleet](fleet/) | 175 USV 与碰撞体、ship | CC BY-NC 4.0 |
+| [asv_175](../vehicles/asv/asv_175/) | 175 无人艇和碰撞体 | CC BY-NC 4.0 |
+| [fleet](fleet/) | 大型船舶几何 | CC BY-NC 4.0 |
 | [survey](survey/) | 黄色 ARMs AUV，合并减面并重新着色，纵向归一化，网页按 2.5 m 展示 | CC BY-NC 4.0 |
 | [x500](x500/) | X500 机架与两种旋翼网格，米制 | [BSD-3-Clause](x500/X500.txt) |
 | [newton](newton/) | Newton 夹爪和活动爪片，含[对应源码](newton/newton-source.zip) | [GPL v2](newton/BlueSim.txt) |

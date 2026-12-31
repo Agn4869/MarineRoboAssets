@@ -14,7 +14,7 @@ out.mkdir(exist_ok=True)
 (out / '.nojekyll').touch()
 models = []
 names = {
-    '175USV_Body': ('usv', '175 无人艇', '水面'),
+    'hull': ('usv', '175 无人艇', '水面'),
     'survey': ('survey', 'ARMs AUV', '水下'),
     'ship': ('ship', '大型船舶', '水面'),
     'newton': ('newton', 'Newton 夹爪主体', '部件'),
@@ -22,7 +22,7 @@ names = {
     'jaw': ('jaw', 'Newton 活动爪片', '部件'),
     'prop0': ('prop0', 'X500 旋翼 01', '部件'),
     'prop2': ('prop2', 'X500 旋翼 02', '部件'),
-    'UCX_175USV_Body': ('collision', '175 碰撞体', '部件')
+    'hull_collision': ('collision', '175 碰撞体', '部件')
 }
 
 
@@ -113,6 +113,8 @@ def robot(file):
 
 
 files = {p.stem:p for p in (assets/'studio').rglob('*.obj') if p.stem in names}
+asv = assets / 'vehicles' / 'asv' / 'asv_175'
+files.update({name: asv / (name + '.obj') for name in ('hull', 'hull_collision')})
 for stem, info in names.items():
     src = files[stem]
     save(read_obj(src), src.relative_to(assets), *info)

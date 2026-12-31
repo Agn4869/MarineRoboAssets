@@ -1,7 +1,7 @@
 # File produced by Open Asset Import Library (http://www.assimp.sf.net)
 # (assimp v5.3.0)
 
-mtllib 175USV_Body.mtl
+mtllib hull.mtl
 
 # 82358 vertex positions
 v -40.4390984 -0.0029863806 48.1478271
